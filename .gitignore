@@ -1,0 +1,9 @@
+# Ignore the virtual environment
+venv/
+__pycache__/
+
+# Ignore the large generated CSV dataset
+lexiscan_dataset_1000.csv
+
+# Ignore temporary Spacy model files (optional, but good practice)
+lexiscan_model/git add .git add .
